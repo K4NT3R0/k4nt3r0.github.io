@@ -22,9 +22,9 @@
   </div>
 
   <div class="card">
-    <h2>2. Permisos, precarga inteligente y almacenamiento local</h2>
+    <h2>2. Ubicación, permisos y almacenamiento local</h2>
     <ul>
-      <li><strong>Ubicación (GPS en primer plano):</strong> Se solicita únicamente con permiso del usuario mientras la app está abierta para detectar la playa o puerto más cercano. La app <strong>no</strong> solicita ni usa ubicación en segundo plano. Las coordenadas no se envían a servidores propios del desarrollador.</li>
+      <li><strong>Ubicación aproximada y precisa (GPS en primer plano, opcional):</strong> Si el usuario concede permiso, la app utiliza la ubicación aproximada y precisa únicamente mientras está en uso para detectar la costa o playa más cercana. Las coordenadas se transmiten de forma cifrada (HTTPS) y <strong>efímera</strong> a los servicios externos de mareas, meteorología y geocodificación (sección 3) solo para mostrar la información solicitada; no se almacenan en servidores propios del desarrollador ni se venden a terceros. El usuario puede denegar este permiso y elegir su playa manualmente. La app <strong>no</strong> solicita ni usa ubicación en segundo plano.</li>
       <li><strong>Precarga periódica en segundo plano (WorkManager):</strong> Para que los datos de mareas y tiempo estén disponibles al instante al abrir la app, Android ejecuta de forma silenciosa y eficiente una actualización periódica (cada 2 horas, solo con conexión) usando exclusivamente las coordenadas de la última costa seleccionada por el usuario y sus favoritas guardadas localmente.</li>
       <li><strong>Micrófono (Asistente de voz):</strong> Se activa únicamente cuando el usuario pulsa el botón de micrófono dentro del asistente para consultas por voz mediante el servicio del sistema. No se graban ni almacenan audios.</li>
       <li><strong>Almacenamiento local privado:</strong> Tus playas favoritas, ajustes y el <em>Diario de pesca</em> permanecen exclusivamente en tu dispositivo.</li>
@@ -33,19 +33,19 @@
 
   <div class="card">
     <h2>3. Servicios de datos externos</h2>
-    <p>La aplicación realiza consultas técnicas anónimas por HTTPS a servicios públicos de terceros: Instituto Hidrográfico de la Marina (IHM) para tablas oficiales en España, Open-Meteo (previsión meteorológica y marina), OpenStreetMap Nominatim (búsqueda geográfica) y enlaces externos opcionales a Windguru.</p>
+    <p>La aplicación realiza consultas técnicas anónimas y cifradas en tránsito (HTTPS) enviando las coordenadas de la costa consultada a servicios públicos de terceros: Instituto Hidrográfico de la Marina (IHM) para tablas oficiales en España, NOAA (EE. UU.), Open-Meteo (previsión meteorológica y marina), OpenStreetMap Nominatim (búsqueda geográfica) y enlaces externos opcionales a Windguru.</p>
   </div>
 
   <div class="card">
     <h2>4. Publicidad (Google AdMob)</h2>
-    <p>Esta aplicación muestra anuncios (banner inferior y anuncios intersticiales) gestionados mediante <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). El SDK de AdMob puede tratar el identificador de publicidad de Android (<code>AD_ID</code>), información técnica básica del dispositivo e interacciones con los anuncios para mostrar publicidad, medir rendimiento y prevenir el fraude.</p>
+    <p>Esta aplicación muestra anuncios (banner inferior y anuncios intersticiales) gestionados mediante <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). El SDK de AdMob puede tratar el identificador de publicidad de Android (<code>AD_ID</code>), información técnica básica del dispositivo, ubicación aproximada derivada de la red e interacciones con los anuncios para mostrar publicidad, medir rendimiento y prevenir el fraude.</p>
     <p>En el Espacio Económico Europeo (EEE) y Reino Unido se solicita el consentimiento mediante el formulario oficial de Google (UMP), modificable en cualquier momento desde <em>Ajustes → Privacidad de anuncios</em>.</p>
     <p>Más información: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Política de privacidad de Google</a>.</p>
   </div>
 
   <div class="card">
     <h2>5. Contacto</h2>
-    <p>Para cualquier consulta sobre privacidad o soporte, escribe a: <a href="mailto:jmgc80@gmail.com</a> · Sitio web: <a href="https://k4nt3r0.github.io">https://k4nt3r0.github.io">jmgc80@gmail.com</a>.</p>
+    <p>Para cualquier consulta sobre privacidad o soporte, escribe a: <a href="mailto:jmgc80@gmail.com">jmgc80@gmail.com</a> · Sitio web: <a href="https://k4nt3r0.github.io" target="_blank" rel="noopener">https://k4nt3r0.github.io</a>.</p>
   </div>
 </body>
 </html>
